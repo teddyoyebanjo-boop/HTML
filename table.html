@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2">
+        <caption>Personal Information</caption>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Country</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Ariel</td>
+                <td>21</td>
+                <td>U.S.A</td>
+            </tr>
+            <tr>
+                <td>Mattew</td>
+                <td>25</td>
+                <td>Nigeria</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sentinel Security — Professional Security Services</title>
+  <meta name="description" content="Sentinel Security provides professional security guards, risk assessment, event security and remote monitoring to protect people, property and assets." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --accent:#0ea5a4; /* teal */
+      --accent-2:#06b6d4;
+      --glass: rgba(255,255,255,0.04);
+      --radius:12px;
+      --max-width:1150px;
+      --gap:20px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background: linear-gradient(180deg,#071025 0%, #071527 60%);
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:32px 18px;
+      display:flex;
+      justify-content:center;
+    }
+    .container{
+      width:100%;
+      max-width:var(--max-width);
+    }
+
+    /* Header */
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:28px;
+    }
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      text-decoration:none;
+      color:inherit;
+    }
+    .logo{
+      width:54px;height:54px;border-radius:10px;
+      display:grid;place-items:center;
+      background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      box-shadow:0 6px 18px rgba(6,182,212,0.12), inset 0 -4px 12px rgba(0,0,0,0.25);
+      font-weight:800;font-size:20px;color:#022;
+    }
+    .brand-title{font-weight:700;font-size:18px;letter-spacing:0.2px}
+    .brand-sub{font-size:12px;color:var(--muted)}
+
+    nav{display:flex;gap:12px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px;padding:8px 12px;border-radius:8px}
+    nav a:hover{color:#fff;background:rgba(255,255,255,0.03)}
+
+    .cta{
+      background:linear-gradient(90deg,var(--accent-2),var(--accent));
+      color:#012;
+      border:none;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer;
+      box-shadow:0 6px 18px rgba(6,182,212,0.12);
+    }
+
+    /* Hero */
+    .hero{
+      display:grid;
+      grid-template-columns:1fr 420px;
+      gap:28px;
+      align-items:center;
+      margin-bottom:32px;
+    }
+    .hero-card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      padding:28px;border-radius:16px;box-shadow:0 8px 28px rgba(2,6,23,0.6);backdrop-filter: blur(6px);
+    }
+    h1{margin:0 0 10px 0;font-size:30px;line-height:1.06}
+    p.lead{margin:0 0 16px;color:var(--muted);font-size:15px}
+
+    .stats{display:flex;gap:14px;margin-top:12px}
+    .stat{background:var(--glass);padding:10px 14px;border-radius:10px;font-weight:700;font-size:13px}
+
+    /* Sidebar quick contact */
+    .contact-quick{
+      padding:18px;border-radius:12px;background:linear-gradient(180deg,#071827,#04101a);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    .contact-quick h3{margin:0 0 8px 0;font-size:16px}
+    .contact-row{display:flex;gap:10px;align-items:center;margin:10px 0}
+    .phone{font-weight:700;font-size:18px}
+
+    /* Services */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:16px;
+      margin-bottom:28px;
+    }
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);
+    }
+    .service-title{font-weight:700;margin:0 0 8px 0}
+    .service-desc{margin:0;color:var(--muted);font-size:14px}
+
+    /* Features & team */
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:28px}
+    .feature{display:flex;gap:12px;align-items:flex-start}
+    .feature .ic{
+      width:48px;height:48px;border-radius:10px;background:rgba(255,255,255,0.03);display:grid;place-items:center;font-weight:700;
+      border:1px solid rgba(255,255,255,0.02);
+    }
+
+    .team-grid{display:flex;gap:12px;flex-wrap:wrap}
+    .team-member{flex:1 1 120px;padding:12px;border-radius:10px;background:rgba(255,255,255,0.01);text-align:center}
+    .avatar{width:72px;height:72px;border-radius:14px;margin:0 auto 8px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:grid;place-items:center;font-weight:800;color:#012}
+
+    /* Testimonials */
+    .testimonials{display:flex;gap:12px;overflow:auto;padding-bottom:6px}
+    .testimonial{min-width:260px;padding:14px;border-radius:12px;background:rgba(255,255,255,0.02)}
+
+    /* Contact form */
+    form{display:grid;gap:10px}
+    label{font-size:13px;color:var(--muted)}
+    input[type="text"], input[type="email"], textarea{
+      padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;font-size:14px;
+      outline:none;
+    }
+    textarea{min-height:120px;resize:vertical}
+    .btn{background:linear-gradient(90deg,var(--accent),var(--accent-2));border:none;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer;color:#022}
+    .note{font-size:13px;color:var(--muted)}
+
+    /* Footer */
+    footer{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:28px;color:var(--muted);font-size:13px}
+    .social a{margin-left:8px;color:var(--muted);text-decoration:none}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .two-col{grid-template-columns:1fr}
+    }
+    @media (max-width:600px){
+      .grid{grid-template-columns:1fr}
+      nav{display:none}
+      header{align-items:flex-start;flex-direction:column;gap:14px}
+      .hero-card{padding:18px}
+    }
+
+    /* accessibility focus */
+    a:focus, button:focus, input:focus, textarea:focus{outline:3px solid rgba(14,165,164,0.18);outline-offset:2px}
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header aria-label="Main header">
+      <a href="#" class="brand" aria-label="Sentinel Security home">
+        <div class="logo" aria-hidden="true">S</div>
+        <div>
+          <div class="brand-title">Sentinel Security</div>
+          <div class="brand-sub">Protecting people • Securing assets</div>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#team">Team</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact" class="cta">Get a Quote</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Hero section">
+      <div class="hero-card" aria-labelledby="hero-title">
+        <h1 id="hero-title">Reliable security solutions for businesses & events</h1>
+        <p class="lead">Trained guards, smart remote monitoring, and comprehensive risk management — ready 24/7 to protect your people and property.</p>
+
+        <div class="stats" role="list" aria-label="Company stats">
+          <div class="stat" role="listitem">24/7 Operations</div>
+          <div class="stat" role="listitem">Licensed & Insured</div>
+          <div class="stat" role="listitem">> 5000 incidents prevented</div>
+        </div>
+
+        <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
+          <button class="cta" onclick="scrollToContact()">Request a Quote</button>
+          <button class="btn" onclick="showServices()">Our Services</button>
+        </div>
+      </div>
+
+      <aside class="contact-quick" aria-labelledby="quick-contact">
+        <h3 id="quick-contact">Quick Contact</h3>
+        <div class="contact-row">
+          <div style="display:flex;flex-direction:column;">
+            <span class="phone">+234 800 000 0000</span>
+            <span class="note">Emergency response line</span>
+          </div>
+        </div>
+        <div style="margin-top:12px">
+          <strong>Office:</strong>
+          <div class="note">12 Marina Rd, Victoria Island, Lagos</div>
+        </div>
+        <div style="margin-top:14px;display:flex;gap:8px">
+          <button class="btn" onclick="scrollToContact()">Contact Us</button>
+          <a href="#services" style="display:inline-block;padding:10px 12px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.03);text-decoration:none;color:var(--muted)">View Services</a>
+        </div>
+      </aside>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" aria-labelledby="services-title">
+      <h2 id="services-title" style="margin:0 0 12px 0">Services</h2>
+      <div class="grid" role="list">
+        <article class="card" role="listitem" aria-labelledby="s1">
+          <h3 id="s1" class="service-title">Manned Guarding</h3>
+          <p class="service-desc">Uniformed, trained security personnel for corporate sites, residential estates and retail spaces.</p>
+        </article>
+
+        <article class="card" role="listitem" aria-labelledby="s2">
+          <h3 id="s2" class="service-title">Event & Crowd Security</h3>
+          <p class="service-desc">Risk-managed security for concerts, conferences, private events and festivals.</p>
+        </article>
+
+        <article class="card" role="listitem" aria-labelledby="s3">
+          <h3 id="s3" class="service-title">Remote Monitoring</h3>
+          <p class="service-desc">24/7 CCTV monitoring, smart analytics, alarm response and incident reporting.</p>
+        </article>
+
+        <article class="card" role="listitem" aria-labelledby="s4">
+          <h3 id="s4" class="service-title">Mobile Patrols</h3>
+          <p class="service-desc">Scheduled and random patrols to deter crime and provide fast on-site response.</p>
+        </article>
+
+        <article class="card" role="listitem" aria-labelledby="s5">
+          <h3 id="s5" class="service-title">Risk & Vulnerability Assessments</h3>
+          <p class="service-desc">On-site audits and customized mitigation plans to strengthen your security posture.</p>
+        </article>
+
+        <article class="card" role="listitem" aria-labelledby="s6">
+          <h3 id="s6" class="service-title">Access Control & Tech</h3>
+          <p class="service-desc">Installation and management of access control systems, biometrics, and integrated alarms.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEATURES + TEAM -->
+    <section class="two-col" aria-label="Features and team">
+      <div>
+        <h2 style="margin-top:0">Why choose Sentinel?</h2>
+        <div class="feature">
+          <div class="ic" aria-hidden="true">01</div>
+          <div>
+            <strong>Professional training</strong>
+            <div class="note">Officers trained to national standards, certified first-aid and crowd control specialists.</div>
+          </div>
+        </div>
+
+        <div class="feature" style="margin-top:12px">
+          <div class="ic" aria-hidden="true">02</div>
+          <div>
+            <strong>Technology-driven</strong>
+            <div class="note">Smart CCTV, real-time alerts, patrol tracking and secure reporting dashboards.</div>
+          </div>
+        </div>
+
+        <div class="feature" style="margin-top:12px">
+          <div class="ic" aria-hidden="true">03</div>
+          <div>
+            <strong>Fast response</strong>
+            <div class="note">Rapid deployment teams and verified emergency escalation procedures.</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="team">
+        <h2 style="margin-top:0">Meet the team</h2>
+        <div class="team-grid" role="list">
+          <div class="team-member" role="listitem">
+            <div class="avatar" aria-hidden="true">AJ</div>
+            <div style="font-weight:700">Adebayo Johnson</div>
+            <div class="note">Operations Manager</div>
+          </div>
+
+          <div class="team-member" role="listitem">
+            <div class="avatar" aria-hidden="true">ME</div>
+            <div style="font-weight:700">Mariam Ekong</div>
+            <div class="note">Head of Training</div>
+          </div>
+
+          <div class="team-member" role="listitem">
+            <div class="avatar" aria-hidden="true">RT</div>
+            <div style="font-weight:700">Rashid Tunde</div>
+            <div class="note">Chief Security Officer</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" aria-labelledby="testi-title">
+      <h2 id="testi-title">Client feedback</h2>
+      <div class="testimonials" role="list" aria-label="Client testimonials">
+        <blockquote class="testimonial" role="listitem">
+          <strong>“Professional and reliable — reduced incidents at our premises within months.”</strong>
+          <div class="note" style="margin-top:8px">— Lagos Logistics Ltd</div>
+        </blockquote>
+
+        <blockquote class="testimonial" role="listitem">
+          <strong>“Their event team managed our crowd safely and efficiently.”</strong>
+          <div class="note" style="margin-top:8px">— AfroSound Festivals</div>
+        </blockquote>
+
+        <blockquote class="testimonial" role="listitem">
+          <strong>“Prompt patrols and clear reporting made all the difference.”</strong>
+          <div class="note" style="margin-top:8px">— Marina Towers Residents</div>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="contact-title" style="margin-top:18px;">
+      <h2 id="contact-title">Contact us</h2>
+      <div style="display:grid;grid-template-columns:1fr 360px;gap:16px">
+        <div>
+          <form id="contactForm" onsubmit="handleSubmit(event)" novalidate>
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Doe" required aria-required="true">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required aria-required="true">
+
+            <label for="service">Service interested in</label>
+            <input type="text" id="service" name="service" placeholder="Event security, Manned guarding...">
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us about your requirement" required aria-required="true"></textarea>
+
+            <div style="display:flex;gap:10px;align-items:center;margin-top:6px">
+              <button class="btn" type="submit">Send Inquiry</button>
+              <div id="formStatus" class="note" role="status" aria-live="polite"></div>
+            </div>
+            <p class="note" style="margin-top:8px">We typically respond within 24 hours. By contacting us you agree to our privacy policy.</p>
+          </form>
+        </div>
+
+        <aside style="padding:18px;border-radius:12px;background:rgba(255,255,255,0.01);">
+          <h3 style="margin-top:0">Office & Support</h3>
+          <p class="note" style="margin-bottom:8px">Sentinel Security HQ</p>
+          <p class="note">12 Marina Rd, Victoria Island, Lagos</p>
+          <p style="margin-top:12px"><strong>Emergency:</strong> +234 800 000 0000</p>
+          <p style="margin-top:12px"><strong>Email:</strong> info@sentinelsecurity.example</p>
+          <div style="margin-top:14px">
+            <strong>Operating hours</strong>
+            <p class="note">Mon–Sun: 24-hour operations (support answers within business hours)</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> Sentinel Security • All rights reserved</div>
+      <div class="social" aria-label="Social links">
+        <a href="#" title="Twitter" aria-label="Twitter">Twitter</a>
+        <a href="#" title="LinkedIn" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" title="Instagram" aria-label="Instagram">Instagram</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // small helpers & simulated contact submission
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function scrollToContact(){
+      document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+    }
+
+    function showServices(){
+      document.getElementById('services').scrollIntoView({behavior:'smooth'});
+    }
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const form = e.target;
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const msg = form.message.value.trim();
+
+      const status = document.getElementById('formStatus');
+      status.textContent = '';
+
+      if(!name || !email || !msg){
+        status.textContent = 'Please complete name, email and message.';
+        status.style.color = '#ffb4b4';
+        return;
+      }
+
+      // basic email pattern
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if(!emailPattern.test(email)){
+        status.textContent = 'Please enter a valid email address.';
+        status.style.color = '#ffb4b4';
+        return;
+      }
+
+      // simulate sending (client-side only)
+      status.textContent = 'Sending...';
+      status.style.color = '#a0e9e8';
+
+      setTimeout(() => {
+        form.reset();
+        status.textContent = 'Thanks — your message has been received. We will contact you soon.';
+        status.style.color = '#a0e9e8';
+      }, 900);
+    }
+  </script>
+</body>
+</html>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NaijaPhones</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./phone.css">
+</head>
+<body>
+
+<header>
+  <h2>📱 NaijaPhones</h2>
+  <button onclick="openCart()">🛒 Cart (<span id="cartCount">0</span>)</button>
+</header>
+
+<section class="hero">
+  <h1>Buy Original Phones in Nigeria 🇳🇬</h1>
+  <p>Fast delivery • Trusted sellers • Pay on delivery</p>
+</section>
+
+<section class="products">
+  <div class="product">
+    <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-15-pro-1.jpg">
+    <h3>iPhone 15 Pro</h3>
+    <p>₦1,450,000</p>
+    <button onclick="addToCart('iPhone 15 Pro',1450000)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://fdn2.gsmarena.com/vv/pics/samsung/samsung-galaxy-s24-ultra-1.jpg">
+    <h3>Samsung S24 Ultra</h3>
+    <p>₦1,200,000</p>
+    <button onclick="addToCart('Samsung S24 Ultra',1200000)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://fdn2.gsmarena.com/vv/pics/google/google-pixel-8-pro-1.jpg">
+    <h3>Google Pixel 8 Pro</h3>
+    <p>₦850,000</p>
+    <button onclick="addToCart('Pixel 8 Pro',850000)">Add to Cart</button>
+  </div>
+</section>
+
+<!-- CART MODAL -->
+<div class="cart-modal" id="cartModal">
+  <div class="cart-content">
+    <h3>Your Cart</h3>
+    <div id="cartItems"></div>
+    <h4>Total: ₦<span id="cartTotal">0</span></h4>
+
+    <button onclick="checkout()">Checkout</button>
+    <button class="close" onclick="closeCart()">Close</button>
+  </div>
+</div>
+
+<!-- WHATSAPP FLOAT BUTTON -->
+<a href="https://wa.me/2349150680250" class="whatsapp" target="_blank">
+  💬 WhatsApp Order
+</a>
+
+<script src="./phone.js"></script>
+</body>
+</html>

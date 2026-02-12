@@ -1,0 +1,128 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+/* Main Wrapper */
+.portfolio-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #000000;
+  text-align: center;
+}
+.profile-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+}
+
+/* header section */
+.header-section {
+  padding: 80px 20px;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.header-text {
+  flex: 1;
+}
+
+.header-text .name {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #f8fafc;
+}
+
+.header-text .role {
+  font-size: 1.5rem;
+  color: #000000;
+  margin: 10px 0;
+}
+
+.header-text .tagline {
+  font-size: 1.1rem;
+  color: #000000;
+}
+
+.header-image {
+  width: 250px;
+  height: 250px;
+  background: #000000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+.profile-image {
+    width: 250px;
+    height: 250%;
+    display: flex;
+}
+/* ABOUT SECTION */
+.about-section {
+  padding: 60px 20px;
+  background: #ffffff;
+  border-radius: 20px;
+  margin-top: 60px;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.about-text {
+  font-size: 1.1rem;
+  color: #ffffff;
+  text-align: center;
+}
+
+/* SKILL SECTION */
+.skills-section {
+    padding: 60px 20px;
+    background: #ffffff;
+    border-radius: 20px;
+    margin-top: 60px;
+    text-align: center;
+}
+
+.skill-text {
+    font-size: 1.1rem;
+    color: #ffffff;
+    text-align: center;
+}
+
+.section-title {
+    color: #000000;
+}
+
+.skills-list {
+    color: #000000;
+}
+
+

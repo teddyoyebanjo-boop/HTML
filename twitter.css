@@ -1,0 +1,227 @@
+/* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+} */
+
+:root{
+    --primary-color: hsl(0, 0%, 100%);
+    --secondary-color:  hsl(204, 94%, 54%);
+    --light-color: hsl(0, 0%, 93%);
+    --dark-color: hsl(210, 25%, 8%);
+    --dark-transparent-color: hsl(204, 54%, 56%);
+    --light-transparent-color: hsla(180, 14%, 97%);
+}
+body {
+  background: var(--primary-color);
+  color: var(--dark-color);
+}
+
+.twiter-homepage {
+  display: flex;
+  max-width: 1200px;
+  margin: auto;
+  width: 100%;
+}
+
+.left-container {
+  width: 20%;
+  padding: 10px;
+  border-right: solid var(--light-color);
+}
+
+
+.left-container .twiter-logo {
+  font-size: 30px;
+}
+
+.nav-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.nav-content li{
+  margin: 15px 0;
+
+}
+.nav-content a{
+  text-decoration: none;
+  text-align: center;
+  gap: 15px;
+  display: flex;
+  font-size: 20px;
+  font-weight: 400;
+  border-radius: 20px;
+  color: hsla(213, 65%, 3%, 0.916);
+  cursor: pointer;
+}
+.nav-content a:hover{
+  background: hsl(210, 1%, 31%);
+}
+
+.post-btn{
+  color: white;
+  background-color: var(--dark-color);
+  border: none;
+  width: 100%;
+  padding: 14px;
+  border-radius: 30px;
+  font-size: 16px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.center-container{
+  flex: 1;
+  border-left: 1px solid hsl(0, 0%, 100%);
+  border-right: 1px solid hsl(0, 0%, 93%);
+  min-width: 0;
+  border-bottom: solid hsl(0, 1%, 28%);
+}
+.center-tabs{
+  display: flex;
+  justify-content: space-around;
+  border-bottom: 1px solid var(--light-color);
+}
+.first-tab{
+  border-bottom: 3px solid var(--secondary-color);
+  font-weight: bold;
+}
+.second-tab{
+  padding: 15px;
+  font-weight: 500;
+}
+.third-tab{
+  padding: 15px;
+  font-weight: 500;
+}
+.homepage{
+   display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px;
+}
+.homepage-icon{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  margin-left: 50px;
+  color: var(--dark-transparent-color);
+  border-bottom: 1px solid var(--light-color);
+}
+.icons:hover{
+  background-color: var(--dark-transparent-color);
+}
+.icons{
+  display: flex;
+  gap: 15px;
+  transition: var(--primary-color) 0.2s ease;
+}
+.icons a{
+  color: var(--dark-transparent-color);
+}
+.homepage-icon button{
+  background: var(--dark-color);
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.homepage img{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.homepage input{
+  flex: 1;
+  border: none;
+  font-size: 18px;
+  outline: none;
+  padding: 10px 0;
+}
+.homepage button{
+  background: var(--dark-color);
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.tweet-container{
+   display: flex;
+  gap: 12px;
+  padding: 15px;
+  border-bottom: 1px solid var(--light-color);
+}
+.tweet-profile-img img{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.content{
+  display: flex;
+  justify-content: space-between;
+}
+.content-icon {
+  display: flex;
+}
+.content-icon a{
+  color: var(--dark-color);
+  justify-content: center;
+  text-align: center;
+}
+.content-icon p{
+  text-align: center;
+  padding: auto;
+}
+.profile-content text{
+  flex: 1;
+}
+.profile-content h4{
+  font-size: 14px;
+  font-weight: bold;
+}
+.profile-content span{
+  color: var(--secondary-color);
+  font-weight: normal;
+  margin-left: 6px;
+}
+.profile-content p{
+  margin: 6px 0;
+  font-size: 15px;
+}
+.post-img img{
+   width: 80%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-top: 10px;
+}
+
+.right-container {
+  width: 250px;
+  padding: 20px;
+}
+
+.card {
+  background: var(--light-transparent-color);
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+.subscribe {
+  background: var(--secondary-color);
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 25px;
+  margin-top: 10px;
+  cursor: pointer;
+  
+}

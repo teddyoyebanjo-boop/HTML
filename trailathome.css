@@ -1,0 +1,42 @@
+.header{
+    
+.navbar-container {
+    display: flex;
+    width: 75%;
+    height: 100%;
+    margin: 0 auto;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+}
+
+body { 
+    align-items: center;
+    text-align: center;
+   background-color: antiquewhite;
+}
+
+.navbar-container {
+    ul 
+}
+
+h1{
+    color: chocolate;
+    text-shadow: 10rem;
+} */
+
+/* .footer {
+    text-align: center;
+    background-color: antiquewhite;
+} */
+
+/* .card-container {
+    width: 15rem;
+    padding: 15px;
+    background-color: antiquewhite;
+    border: 2px solid;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+}

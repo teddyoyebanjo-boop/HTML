@@ -1,0 +1,84 @@
+.linear {
+    width: 10rem;
+    height: 10rem;
+    background: linear-gradient(to right, rgb(150, 50, 120), rgb(50, 100, 255)) hsl(120, 100%, 50%);
+}
+
+body{
+    background: linear-gradient(to top, #ffbbaf, #aa00fa, #fa12fa), url(./images/A\ New\ Design\ -\ Made\ with\ PosterMyWall.jpg); background-image: center;
+    background-size: contain;
+    background-blend-mode: color;
+
+}
+
+.radial{
+    width: 10rem;
+    height: 10rem;
+    background: radial-gradient(circle, rgb(255, 50, 0), rgb(225, 200, 50), rgb(100, 250, 50)); 
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.background {
+    width: 100%;
+    height: 100%;
+    background-image: url(./images/pdv\ criativo\ arroz.jpeg);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    filter: blur(1px);
+    }
+
+.content {
+    color: white;
+    text-align: center;
+    padding-top: 20rem;
+}
+
+.content h2 {
+    font-size: 4rem;
+}
+
+.content h2:hover{
+    color: hsl(300, 100%, 50%);
+}
+
+
+.content button{
+    padding: 15px 20px;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0%, 0%, 0.4);
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.content::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -100;
+    width: 100%;
+    height: 100%;
+    background: hsla(20, 100%, 60%, 0.4);
+    z-index: -1;
+    transition: bottom 0.4s ease;
+}
+
+.content button:hover::before{
+    buttom: 0;
+}
